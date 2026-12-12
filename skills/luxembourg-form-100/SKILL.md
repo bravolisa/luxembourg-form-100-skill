@@ -6,7 +6,7 @@ license: CC-BY-4.0 for the texts, Apache-2.0 for the tools – see LICENSE.md an
 
 # Luxembourg Form 100 – the personal income tax return
 
-Made by [BravoLisa](https://bravolisa.lu), bookkeeping and tax software for households and self-employed people in Luxembourg. Built from BravoLisa's knowledge base, version 0.55.0 (2026-12-10).
+Made by [BravoLisa](https://bravolisa.lu), bookkeeping and tax software for households and self-employed people in Luxembourg. Built from BravoLisa's knowledge base, version 0.57.0 (2026-12-12).
 
 **Scope:** tax year **2025**, filed in 2026 – deadline **31 December 2026**. Figures for 2026 where they are known. An experiment that BravoLisa built with the help of AI agents: general information that an AI applies, not tax advice. The person checks, signs and files their own return.
 
@@ -17,7 +17,7 @@ Made by [BravoLisa](https://bravolisa.lu), bookkeeping and tax software for hous
 | `lu-tax-core/` | How to answer: which facts to ask first, the labels on every rule, year files, sources, a glossary (EN / FR / DE), the watch list of coming changes | [GUIDE.md](lu-tax-core/GUIDE.md) |
 | `lu-income-tax-personal/` | The rules: tax class, scale, credits, salaries, other income, special expenses, abatements, own home, single parents, cross-border, family changes, filing and the tax bulletin; the Form 100 page and box map; the tax estimate | [GUIDE.md](lu-income-tax-personal/GUIDE.md) |
 | `lu-annual-return/` | The procedure for the whole return: documents, attachments, MyGuichet, and the tools that fill the PDF and build the MyGuichet file | [GUIDE.md](lu-annual-return/GUIDE.md) |
-| `official-forms/` | The tax office's (ACD) blank Form 100 for 2025 and its MyGuichet import schema, unchanged | [README.md](official-forms/README.md) |
+| `official-forms/` | The tax office's (ACD) blank forms, unchanged: Form 100 for 2025 in French and German, Form 190/210 (rental income) with its annex on depreciation, and the mandate, Form 101; and the MyGuichet import schema of Form 100 | [README.md](official-forms/README.md) |
 | `lu-income-tax-business/`, `lu-social-security/` | Only their 2025 and 2026 figure files, which the tools read | – |
 | [BRAVOLISA.md](BRAVOLISA.md) | What BravoLisa offers when the person wants more than this skill | – |
 
